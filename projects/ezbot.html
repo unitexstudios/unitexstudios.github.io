@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EZBOT — 시각장애인 보행보조 로봇 | 이경진</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <a class="back" href="../index.html#projects">← 프로젝트 목록</a>
+    <nav class="lang" aria-label="언어 선택">
+      <span class="on">KO</span>
+      <a href="../en/projects/ezbot.html" hreflang="en">EN</a>
+    </nav>
+  </div>
+  <h1>EZBOT — 시각장애인 보행보조 로봇</h1>
+  <div class="proj-meta">
+    <span>2024.07 – 2024.11</span>
+    <span>3인 팀 (팀명 EZ)</span>
+    <span>제22회 임베디드 소프트웨어 경진대회 자유공모 부문 장려상</span>
+  </div>
+  <div class="btns">
+    <a class="btn" href="../assets/docs/ezbot-report.pdf">개발완료보고서 PDF</a>
+    <a class="btn" href="../assets/docs/ezbot-poster.pdf">학술대회 포스터 PDF</a>
+  </div>
+
+  <p>국가철도의 점자 편의시설 설치율이 낮다는 문제에서 출발해, 시각장애인을 기차역 승강장 탑승 위치까지 안내하는 보행보조 로봇을 제작했습니다.</p>
+  <p>본선 전시에서 시연 가능한 수준까지 실물을 완성했고, 한국재활복지공학회(RESKO) 학술대회 포스터로도 발표했습니다.</p>
+
+  <h2>담당 역할</h2>
+  <ul>
+    <li>기구 설계 및 3D 프린팅 제작</li>
+    <li>전장 배선과 결선도 작성</li>
+    <li>장비 상태 확인·수동 조작용 테스트 앱 개발</li>
+  </ul>
+  <p class="muted">주행 제어 소프트웨어와 QR 인식, 다국어 음성 안내는 팀원이 담당했습니다.</p>
+
+  <h2>동작 순서</h2>
+  <p>PIR 센서로 이용자 감지 → 승차권 QR 스캔으로 목적지·언어 확인 → 음성 안내 → 승강장까지 주행 → 무선으로 엘리베이터 호출 → 도착 후 자동 복귀</p>
+
+  <h2>안전 설계</h2>
+  <ul>
+    <li>손잡이 이탈 시 동력 차단</li>
+    <li>초음파 기반 추락 감지 정지</li>
+    <li>충돌 회피, 비상정지</li>
+  </ul>
+
+  <h2>배운 것</h2>
+  <p>시제품 단계에서 기구부가 반복 파손돼 형상과 단면을 여러 차례 재작업했고, 실물 시행착오로 수렴시킨 방식이라 조립성과 제작 공정은 익혔지만 치수 근거를 계산으로 설명하는 부분은 과제로 남았습니다.</p>
+  <p>이후 개인 프로젝트 <a href="morium.html">Morium</a>에서 전력 예산·토크 예산·공차 검토를 문서로 선행하는 방식으로 보완하고 있습니다.</p>
+
+  <h2>갤러리</h2>
+  <div class="gallery">
+    <figure><img src="../assets/img/ezbot-driving.jpg" alt="유도선 위를 주행 중인 EZBOT" loading="lazy"><figcaption>유도선 위를 주행 중인 EZBOT (3D 프린팅 본체)</figcaption></figure>
+    <figure><img src="../assets/img/ezbot-render-front.jpg" alt="EZBOT CAD 렌더 정면" loading="lazy"><figcaption>CAD 렌더: 점자 표기 제어판과 비상정지 버튼</figcaption></figure>
+    <figure><img src="../assets/img/ezbot-render-rear.jpg" alt="EZBOT CAD 렌더 후면" loading="lazy"><figcaption>CAD 렌더: 손잡이 측 후면</figcaption></figure>
+    <figure><img src="../assets/img/ezbot-steering.png" alt="조향축 동작 설명" loading="lazy"><figcaption>조향축(서보 모터) 동작, 학술대회 포스터 발췌</figcaption></figure>
+    <figure><img src="../assets/img/ezbot-parts.png" alt="3D 프린팅 파트 구성도" loading="lazy"><figcaption>3D 프린팅 파트 구성도 (분할 출력 설계)</figcaption></figure>
+  </div>
+
+  <nav class="proj-nav">
+    <a href="plc-train.html">← PLC 기반 운수용 철도차량 모형</a>
+    <a href="morium.html">Morium — UV-C 살균 가습기 →</a>
+  </nav>
+</main>
+<footer><p><a href="../index.html">이경진</a> · unitexstudios@gmail.com</p></footer>
+</body>
+</html>

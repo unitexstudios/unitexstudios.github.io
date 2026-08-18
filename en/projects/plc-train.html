@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLC-Based Rail Vehicle Model | Kyungjin Lee</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <a class="back" href="../index.html#projects">← All projects</a>
+    <nav class="lang" aria-label="Language">
+      <a href="../../projects/plc-train.html" hreflang="ko">KO</a>
+      <span class="on">EN</span>
+    </nav>
+  </div>
+  <h1>PLC-Based Rail Vehicle Model</h1>
+  <div class="proj-meta">
+    <span>Jun 2022 – Sep 2022</span>
+    <span>Team of 4 (high school graduation project)</span>
+    <span>Encouragement Award, Daegu Specialized High School Project Competition</span>
+  </div>
+  <div class="btns">
+    <a class="btn" href="../../assets/docs/plc-train-sheet.pdf">Technical Sheet (PDF)</a>
+  </div>
+
+  <p>We built a working subway model in which propulsion, braking, doors, and safety devices are divided across two PLCs.</p>
+  <p>The train body was designed in 3D and printed externally by FDM.</p>
+
+  <h2>My Part</h2>
+  <ul>
+    <li>Wiring design and physical installation for the entire system, from the control box through to the vehicle</li>
+    <li>Component research, selection, and ordering</li>
+  </ul>
+
+  <h2>Safety Design (fail-safe)</h2>
+  <p>The emergency stop and dead-man switch were wired so that the system defaults to braking even if a wire breaks.</p>
+  <p>These conditions were fixed before the normal operating logic, and the wiring diagram was drawn around them.</p>
+  <ul>
+    <li>Dead-man switch: automatic stop after a set period without operator input</li>
+    <li>Four-stage braking on emergency stop</li>
+    <li>Neutral enforced at start-up, and every gear change forced to pass through neutral</li>
+    <li>Reverse disabled unless the vehicle is at a standstill</li>
+  </ul>
+
+  <h2>Control Architecture</h2>
+  <ul>
+    <li>PLC 1: door opening and closing, door sensors, gear (forward / neutral / reverse), traction control</li>
+    <li>PLC 2: three-stage brake, two independent emergency stop circuits, dead-man switch, ignition</li>
+    <li>Development environment: LS ELECTRIC XG5000 ladder diagrams</li>
+  </ul>
+
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <figure><img src="../../assets/img/plc-overview.jpg" alt="System overview" loading="lazy"><figcaption>Completed system: tunnel diorama, control box, foot switch</figcaption></figure>
+    <figure><img src="../../assets/img/plc-train-led.jpg" alt="Train model with lights on" loading="lazy"><figcaption>3D printed train model with headlights and cabin lights on</figcaption></figure>
+    <figure><img src="../../assets/img/plc-front.jpg" alt="Tunnel diorama, front view" loading="lazy"><figcaption>Diorama front view, finished with photographs of a real tunnel</figcaption></figure>
+    <figure><img src="../../assets/img/plc-panel.jpg" alt="Operator control panel" loading="lazy"><figcaption>Operator control panel I built: two emergency stop circuits, selector switches, indicators</figcaption></figure>
+    <figure><img src="../../assets/img/plc-wiring-work.jpg" alt="Wiring work inside the control box" loading="lazy"><figcaption>Wiring work inside the control box</figcaption></figure>
+    <figure><img src="../../assets/img/plc-wiring-diagram.png" alt="PLC I/O wiring diagram" loading="lazy"><figcaption>PLC input and output wiring diagram, drawn by me</figcaption></figure>
+    <figure><img src="../../assets/img/plc-xg5000.png" alt="XG5000 variable table" loading="lazy"><figcaption>XG5000 variable table: ignition, platform screen door, emergency braking device assignments</figcaption></figure>
+  </div>
+
+  <nav class="proj-nav">
+    <span></span>
+    <a href="ezbot.html">EZBOT — Walking Aid Robot →</a>
+  </nav>
+</main>
+<footer><p><a href="../index.html">Kyungjin Lee</a> · unitexstudios@gmail.com</p></footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EZBOT — Walking Aid Robot for the Visually Impaired | Kyungjin Lee</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <a class="back" href="../index.html#projects">← All projects</a>
+    <nav class="lang" aria-label="Language">
+      <a href="../../projects/ezbot.html" hreflang="ko">KO</a>
+      <span class="on">EN</span>
+    </nav>
+  </div>
+  <h1>EZBOT — Walking Aid Robot for the Visually Impaired</h1>
+  <div class="proj-meta">
+    <span>Jul 2024 – Nov 2024</span>
+    <span>Team of 3 (team EZ)</span>
+    <span>Encouragement Award, 22nd Embedded Software Contest, open category</span>
+  </div>
+  <div class="btns">
+    <a class="btn" href="../../assets/docs/ezbot-report.pdf">Development Report (PDF)</a>
+    <a class="btn" href="../../assets/docs/ezbot-poster.pdf">Conference Poster (PDF)</a>
+  </div>
+
+  <p>The project started from a gap in accessibility: braille and tactile guidance facilities are sparsely installed across the national rail network, so we built a robot that guides visually impaired passengers to their boarding position on the platform.</p>
+  <p>We completed a prototype that could be demonstrated live at the final exhibition, and also presented it as a poster at the Rehabilitation Engineering and Assistive Technology Society of Korea (RESKO) conference.</p>
+
+  <h2>My Part</h2>
+  <ul>
+    <li>Mechanical design and 3D printed fabrication</li>
+    <li>Electrical wiring and wiring diagrams</li>
+    <li>Test application for status checks and manual operation</li>
+  </ul>
+  <p class="muted">Driving control software, QR recognition, and multilingual voice guidance were handled by teammates.</p>
+
+  <h2>Operating Sequence</h2>
+  <p>PIR sensor detects the user → ticket QR scan confirms destination and language → voice guidance → drives to the platform → calls the elevator wirelessly → returns automatically on arrival</p>
+
+  <h2>Safety Design</h2>
+  <ul>
+    <li>Power cut when the user releases the handle</li>
+    <li>Ultrasonic fall detection stop</li>
+    <li>Collision avoidance and emergency stop</li>
+  </ul>
+
+  <h2>What I Learned</h2>
+  <p>The mechanical parts broke repeatedly during prototyping, so I reworked the geometry and cross sections several times, and converging by physical trial and error taught me a great deal about assembly and manufacturability while leaving me unable to justify a dimension with a calculation.</p>
+  <p>I am addressing that in my personal project <a href="morium.html">Morium</a>, where the power budget, torque budget, and tolerance review are written down before anything is built.</p>
+
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <figure><img src="../../assets/img/ezbot-driving.jpg" alt="EZBOT driving along a guidance line" loading="lazy"><figcaption>EZBOT driving along a guidance line (3D printed body)</figcaption></figure>
+    <figure><img src="../../assets/img/ezbot-render-front.jpg" alt="EZBOT CAD render, front" loading="lazy"><figcaption>CAD render: control panel with braille labels and emergency stop</figcaption></figure>
+    <figure><img src="../../assets/img/ezbot-render-rear.jpg" alt="EZBOT CAD render, rear" loading="lazy"><figcaption>CAD render: rear view with handle</figcaption></figure>
+    <figure><img src="../../assets/img/ezbot-steering.png" alt="Steering axis diagram" loading="lazy"><figcaption>Steering axis (servo motor) motion, from the conference poster</figcaption></figure>
+    <figure><img src="../../assets/img/ezbot-parts.png" alt="3D printed part layout" loading="lazy"><figcaption>3D printed part layout for split printing</figcaption></figure>
+  </div>
+
+  <nav class="proj-nav">
+    <a href="plc-train.html">← PLC-Based Rail Vehicle Model</a>
+    <a href="morium.html">Morium — UV-C Sanitizing Humidifier →</a>
+  </nav>
+</main>
+<footer><p><a href="../index.html">Kyungjin Lee</a> · unitexstudios@gmail.com</p></footer>
+</body>
+</html>

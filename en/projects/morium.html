@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morium — ESP32-Based UV-C Sanitizing Humidifier | Kyungjin Lee</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <a class="back" href="../index.html#projects">← All projects</a>
+    <nav class="lang" aria-label="Language">
+      <a href="../../projects/morium.html" hreflang="ko">KO</a>
+      <span class="on">EN</span>
+    </nav>
+  </div>
+  <h1>Morium — ESP32-Based UV-C Sanitizing Humidifier</h1>
+  <div class="proj-meta">
+    <span class="badge badge-wip">In progress</span>
+    <span>Personal project</span>
+    <span>Documentation-first design</span>
+  </div>
+  <div class="btns">
+    <a class="btn" href="../../assets/docs/morium-design-docs.pdf">Design Documents (PDF, 19 pages)</a>
+  </div>
+
+  <p>The project began with the thought that a humidifier sitting idle for three seasons is a waste, so I am designing a small appliance that combines one with a moss terrarium and earns its desk space all year.</p>
+  <p>Documentation comes before geometry: every decision from requirements down to component selection is written before it is drawn.</p>
+
+  <h2>Current Status</h2>
+  <ul>
+    <li><strong>Complete:</strong> product requirements document, system architecture and power budget, preliminary BOM, firmware state machine and safety logic, fabrication dimension reference, benchmark of hygiene technology in commercial products (six documents, published as PDF)</li>
+    <li><strong>In progress:</strong> adding drivetrain torque budget and tolerance review to the power budget document, detailed CAD</li>
+    <li><strong>Not started:</strong> prototype fabrication, firmware implementation</li>
+  </ul>
+
+  <h2>Design Constraints</h2>
+  <p>For the UV-C sanitizing section, the light-shielding structure and interlock were fixed as constraints before the enclosure geometry was drawn.</p>
+  <p>Separation of the water and electronics compartments, automatic UV shutoff through a hardware interlock when the lid opens, and ultrasonic cutoff within 100 ms at low water level were all locked in at the requirements stage.</p>
+
+  <h2>CAD</h2>
+  <p>Key dimensions are parameterized in CadQuery, so changing a dimension regenerates the geometry and every decision stays in the code.</p>
+
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <figure><img src="../../assets/img/morium-preview.png" alt="Morium enclosure, four views" loading="lazy"><figcaption>Enclosure, four views (250 × 100 × 124 mm)</figcaption></figure>
+    <figure><img src="../../assets/img/morium-exploded.png" alt="Morium exploded view" loading="lazy"><figcaption>Exploded view: body, PCB carrier, water tank, diorama cover</figcaption></figure>
+    <figure><img src="../../assets/img/morium-section.png" alt="Morium section view" loading="lazy"><figcaption>Center section: moss tray and drainage slits</figcaption></figure>
+  </div>
+
+  <nav class="proj-nav">
+    <a href="ezbot.html">← EZBOT — Walking Aid Robot</a>
+    <span></span>
+  </nav>
+</main>
+<footer><p><a href="../index.html">Kyungjin Lee</a> · unitexstudios@gmail.com</p></footer>
+</body>
+</html>

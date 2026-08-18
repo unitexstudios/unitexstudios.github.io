@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morium — ESP32 기반 UV-C 살균 가습기 | 이경진</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <a class="back" href="../index.html#projects">← 프로젝트 목록</a>
+    <nav class="lang" aria-label="언어 선택">
+      <span class="on">KO</span>
+      <a href="../en/projects/morium.html" hreflang="en">EN</a>
+    </nav>
+  </div>
+  <h1>Morium — ESP32 기반 UV-C 살균 가습기</h1>
+  <div class="proj-meta">
+    <span class="badge badge-wip">진행 중</span>
+    <span>개인 프로젝트</span>
+    <span>문서 선행 설계</span>
+  </div>
+  <div class="btns">
+    <a class="btn" href="../assets/docs/morium-design-docs.pdf">설계 문서 모음 PDF (19p)</a>
+  </div>
+
+  <p>가습기가 겨울에만 쓰이는 것이 아깝다는 생각에서 출발해, 데스크테리어(이끼)와 결합해 사계절 쓰이는 소형 가전을 설계하고 있습니다.</p>
+  <p>형상 작업보다 문서 작성을 앞에 두고, 요구사항에서 부품 선정까지의 근거를 남기는 방식으로 진행합니다.</p>
+
+  <h2>현재 상태</h2>
+  <ul>
+    <li><strong>작성 완료:</strong> 제품 요구사항 정의서(PRD), 시스템 아키텍처·전력 예산, 예비 BOM, 펌웨어 상태머신·안전 로직, 제작 치수 레퍼런스, 상용 제품 위생 기술 벤치마크 (6종, PDF로 공개)</li>
+    <li><strong>진행 중:</strong> 구동계 토크 예산과 공차 검토를 전력 예산 문서에 추가, CAD 상세 설계</li>
+    <li><strong>미착수:</strong> 시제품 제작, 펌웨어 구현</li>
+  </ul>
+
+  <h2>설계 제약</h2>
+  <p>UV-C 살균부는 광원 노출 차단 구조와 인터록을 설계 제약으로 먼저 확정한 뒤 형상을 잡았습니다.</p>
+  <p>물·전자 격벽 분리, 뚜껑 개방 시 UV 자동 소등(하드웨어 인터록), 저수위 시 초음파 100ms 내 차단을 요구사항 단계에서 고정했습니다.</p>
+
+  <h2>CAD</h2>
+  <p>CadQuery로 주요 치수를 변수화해 관리하며, 치수를 수정하면 형상이 다시 생성되므로 결정한 치수가 코드로 남습니다.</p>
+
+  <h2>갤러리</h2>
+  <div class="gallery">
+    <figure><img src="../assets/img/morium-preview.png" alt="Morium 외형 4면도" loading="lazy"><figcaption>외형 4면도 (250 × 100 × 124 mm)</figcaption></figure>
+    <figure><img src="../assets/img/morium-exploded.png" alt="Morium 분해도" loading="lazy"><figcaption>분해도: 본체, PCB 캐리어, 물탱크, 디오라마 커버</figcaption></figure>
+    <figure><img src="../assets/img/morium-section.png" alt="Morium 단면도" loading="lazy"><figcaption>중앙 단면: 모스 트레이와 배수 슬릿</figcaption></figure>
+  </div>
+
+  <nav class="proj-nav">
+    <a href="ezbot.html">← EZBOT — 시각장애인 보행보조 로봇</a>
+    <span></span>
+  </nav>
+</main>
+<footer><p><a href="../index.html">이경진</a> · unitexstudios@gmail.com</p></footer>
+</body>
+</html>
